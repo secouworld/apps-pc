@@ -20,8 +20,14 @@ Projets d’applications pour ordinateurs personnels.
 - `scripts/` : squelette utilitaire (Utilitaires)
 - `assets/` : emplacement de ressources (Autre)
 
-## Statut
-🚧 Squelette prévu — fonctionnalités non implémentées. Synchronisé avec GITHUB_PROJECTS_SYNC.md.
+## État
+Les applications de bureau prévues ne sont pas développées dans ce dépôt.
+Un modèle CSV local et un guide LibreOffice Calc sont fournis pour démarrer
+un suivi de tâches sans compte ni service distant.
+
+## Guide pratique
+- [Créer un suivi dans LibreOffice Calc](TUTORIEL.md)
+- [Modèle CSV de suivi de tâches](examples/suivi-taches.csv)
 
 ## Classement et suivi
 

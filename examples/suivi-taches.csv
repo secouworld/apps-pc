@@ -1,0 +1,4 @@
+ID;Tâche;Catégorie;Statut;Priorité;Échéance;Notes
+T-001;Classer les documents du projet;Organisation;À faire;Moyenne;2026-12-22;Exemple fictif à remplacer
+T-002;Vérifier une sauvegarde de test;Informatique;En cours;Haute;2026-12-24;Ne contient aucune donnée réelle
+T-003;Relire la documentation;Projet;Terminé;Basse;2026-12-18;Exemple fictif à supprimer
